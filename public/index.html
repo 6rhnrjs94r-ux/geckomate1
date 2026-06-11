@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>도마뱀 관리 서버</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <img src="/크레 1.png" class="title-img">
+    <h1>🦎 크레스티드 게코 관리 시스템</h1>
+    <img src="/크레 2.png" class="title-img">
+</div>
+
+    <p>도마뱀 개체를 등록하세요!</p>
+
+    <form action="/lizard" method="get">
+
+        <input type="text"
+               name="name"
+               placeholder="이름 입력">
+
+        <input type="number"
+               name="age"
+               placeholder="나이(개월) 입력">
+
+        <input type="number"
+               name="weight"
+               placeholder="몸무게(g) 입력">
+
+        <input type="number"
+               name="dayWithoutFood"
+               placeholder="마지막 급여 후 경과일">
+
+        <input type="text"
+               name="morph"
+               placeholder="모프 입력">
+
+        <button type="submit">
+            건강 분석 시작
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
